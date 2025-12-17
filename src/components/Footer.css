@@ -1,0 +1,20 @@
+.footer {
+  background-color: #333;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-contact h3 {
+  margin: 0;
+}
+
+.footer-copyright p {
+  margin: 0;
+}
